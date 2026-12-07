@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beni Ne Kadar Tanıyorsun? ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Başlangıç Ekranı -->
+        <div id="start-screen" class="card active">
+            <div class="emoji">💌</div>
+            <h1>Beni Ne Kadar Tanıyorsun?</h1>
+            <p>10 soruluk özel test hazır! Bakalım beni gerçekten ne kadar iyi tanıyorsun? Hazırsan başla.</p>
+            <button id="start-btn" class="btn">Testi Başlat ✨</button>
+        </div>
+
+        <!-- Soru Ekranı -->
+        <div id="quiz-screen" class="card">
+            <div class="header">
+                <span id="question-counter">Soru 1 / 10</span>
+                <span id="score-badge">Skor: 0</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            <h2 id="question-text">Soru buraya gelecek?</h2>
+            <div id="options-container" class="options"></div>
+        </div>
+
+        <!-- Sonuç Ekranı -->
+        <div id="result-screen" class="card">
+            <div id="result-emoji" class="emoji">🏆</div>
+            <h1 id="result-title">Test Bitti!</h1>
+            <p id="result-score" class="score-text">10 soruda 10 doğru!</p>
+            <p id="result-message">Harikasın!</p>
+            <div id="wrong-answers-box" class="wrong-box"></div>
+            <button id="restart-btn" class="btn">Tekrar Çöz 🔄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
